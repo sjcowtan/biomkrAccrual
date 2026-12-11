@@ -5,7 +5,8 @@ on:
     branches: [main, master, tweaks]
   pull_request:
     branches: [main, master]
-  workflow_dispatch
+  workflow_dispatch:
+    branches: [main]
 
 name: R-CMD-check
 
